@@ -1,0 +1,6 @@
+#Include <studio.h>
+int main()
+{
+print("Hello World")
+return;
+}
